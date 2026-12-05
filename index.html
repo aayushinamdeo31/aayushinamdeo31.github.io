@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayushi Namdeo — SDE II · Distributed Systems, AI Infra & Full-Stack</title>
+  <meta
+    name="description"
+    content="Engineering portfolio, technical writing, and interactive system architecture demos by Aayushi Namdeo — Software Development Engineer II at Amazon with 6+ years of experience."
+  />
+  <meta property="og:title" content="Aayushi Namdeo — Engineering Notes & Systems Portfolio" />
+  <meta
+    property="og:description"
+    content="Interactive ML pipeline builder, multi-agent LLM judge simulator, and deep-dive engineering case studies from 6+ years of building distributed systems and AWS cloud-native infrastructure."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aayushinamdeo31.github.io/" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("an-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Aayushi Namdeo home">
+        <span class="brand-mark">AN</span>
+        <span>aayushi<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="#writing">Writing</a>
+        <a class="nav-link" href="#workbench">Interactive Lab</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-btn" id="open-cmd-btn" type="button" aria-label="Open command palette">
+          <span>Command</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle-btn" type="button" aria-label="Toggle light and dark theme">
+          <span id="theme-toggle-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="status-pulse" aria-hidden="true"></span>
+              <span>SDE II @ Amazon · Bangalore · 6+ Years</span>
+            </div>
+            <h1 class="hero-title">
+              Designing <em>distributed systems</em>, AI platforms &amp; thoughtful interfaces.
+            </h1>
+            <p class="hero-lead">
+              I'm <strong>Aayushi Namdeo</strong>, a Software Development Engineer II owning end-to-end backend services,
+              AWS cloud-native architectures, and AI/ML infrastructure—from multi-agent LLM annotation pipelines to
+              high-throughput retail personalization across 24+ global marketplaces.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#workbench">Try Interactive Demos</a>
+              <a class="btn btn-secondary" href="#writing">Read Case Studies</a>
+              <button class="btn btn-secondary" id="copy-email-btn" type="button">Copy Email</button>
+              <button class="btn btn-secondary" id="print-resume-btn" type="button">Print Resume</button>
+            </div>
+          </div>
+
+          <aside class="sys-card" aria-label="Engineer profile summary">
+            <div class="sys-card-header">
+              <span class="sys-card-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span>system.profile.json</span>
+            </div>
+            <div class="sys-card-body">
+              <div class="sys-kv-list">
+                <div class="sys-kv">
+                  <span class="sys-k">role</span>
+                  <span class="sys-v">SDE II · Amazon</span>
+                </div>
+                <div class="sys-kv">
+                  <span class="sys-k">tenure</span>
+                  <span class="sys-v">6+ yrs (Amazon: 2021–Present)</span>
+                </div>
+                <div class="sys-kv">
+                  <span class="sys-k">domains</span>
+                  <span class="sys-v">Distributed Systems · AI/ML Infra</span>
+                </div>
+                <div class="sys-kv">
+                  <span class="sys-k">stack</span>
+                  <span class="sys-v">Java · Python · TypeScript · AWS</span>
+                </div>
+                <div class="sys-kv">
+                  <span class="sys-k">education</span>
+                  <span class="sys-v">B.Tech CSE · 8.6 CGPA</span>
+                </div>
+                <div class="sys-kv">
+                  <span class="sys-k">links</span>
+                  <span class="sys-v">
+                    <a class="project-link" href="https://github.com/aayushinamdeo31" target="_blank" rel="noopener">GitHub</a>
+                    ·
+                    <a class="project-link" href="https://www.linkedin.com/in/aayushi-namdeo-b17a74149/" target="_blank" rel="noopener">LinkedIn</a>
+                  </span>
+                </div>
+              </div>
+              <div class="tag-row" style="margin-top: 8px;">
+                <span class="tech-tag">Bedrock · Claude</span>
+                <span class="tech-tag">Airflow</span>
+                <span class="tech-tag">CloudFormation / CDK</span>
+                <span class="tech-tag">MCP</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="metrics-strip" aria-label="Key engineering impact metrics">
+          <div class="metric-cell">
+            <div class="metric-val">8–16w <span>→ 1–2d</span></div>
+            <div class="metric-label">ML pipeline setup time (7x faster replication) via visual IaC platform</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">~99<span>%</span></div>
+            <div class="metric-label">Annotation cost cut ($900 vs $200k/yr; 15k pairs in 2 days vs 12 wks)</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">81.2<span>%</span></div>
+            <div class="metric-label">LLM-vs-human alignment for Claude Bedrock batch judge (vs 62.9% MiniLM)</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">25<span>%+</span></div>
+            <div class="metric-label">Annual CTR &amp; conversion lift across 24+ global Amazon marketplaces</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Writing & Case Studies -->
+    <section class="section" id="writing">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 · Engineering Notes &amp; Case Studies</div>
+            <h2 class="section-title">Writing on systems I've architected</h2>
+            <p class="section-subtitle">
+              Long-form breakdowns of my work history—rendered directly from Markdown files in
+              <code>content/writing/</code>. Click any note to open the reader.
+            </p>
+          </div>
+          <div class="writing-filters" id="writing-filters" role="group" aria-label="Filter articles by topic">
+            <button class="pill-btn is-active" data-tag="all" type="button">All</button>
+            <button class="pill-btn" data-tag="ai-infra" type="button">#ai-infra</button>
+            <button class="pill-btn" data-tag="aws" type="button">#aws</button>
+            <button class="pill-btn" data-tag="distributed-systems" type="button">#distributed-systems</button>
+            <button class="pill-btn" data-tag="security" type="button">#security</button>
+          </div>
+        </div>
+
+        <div class="writing-grid" id="writing-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Engineering Workbench -->
+    <section class="section" id="workbench">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 · Interactive Engineering Workbench</div>
+            <h2 class="section-title">Don't just read the resume—inspect the craft</h2>
+            <p class="section-subtitle">
+              Two live interactive sandboxes inspired directly by systems I designed and shipped in production.
+            </p>
+          </div>
+          <div class="lab-tabs" role="tablist" aria-label="Interactive system demos">
+            <button
+              class="lab-tab is-active"
+              id="tab-pipeline"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-pipeline"
+              type="button"
+            >
+              01. ML Pipeline → IaC Studio
+            </button>
+            <button
+              class="lab-tab"
+              id="tab-eval"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-eval"
+              type="button"
+            >
+              02. Multi-Agent LLM Judge
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel 1: ML Pipeline Builder -->
+        <div class="lab-panel" id="panel-pipeline" role="tabpanel" aria-labelledby="tab-pipeline">
+          <div class="lab-toolbar">
+            <div class="lab-toolbar-group">
+              <span class="sys-k">preset:</span>
+              <button class="pill-btn is-active" data-preset="bedrock-judge" type="button">Bedrock Batch Judge</button>
+              <button class="pill-btn" data-preset="sagemaker-rerank" type="button">SageMaker Reranker</button>
+              <button class="pill-btn" data-preset="multi-agent-annot" type="button">Multi-Agent Annotation</button>
+            </div>
+            <div class="lab-toolbar-group">
+              <span class="tech-tag">One code review deploys everything</span>
+            </div>
+          </div>
+
+          <div class="lab-split">
+            <div class="lab-canvas">
+              <div>
+                <div class="sys-k" style="margin-bottom: 8px;">Toggle topology stages to regenerate IaC &amp; DAG:</div>
+                <div class="node-palette" id="pipeline-node-palette"></div>
+              </div>
+
+              <div class="pipeline-dag-view">
+                <div class="sys-k" style="margin-bottom: 10px;">Live Topology Graph</div>
+                <div class="dag-flow" id="pipeline-dag-flow"></div>
+              </div>
+
+              <div class="impact-callout" id="pipeline-impact"></div>
+            </div>
+
+            <div class="lab-code-pane">
+              <div class="code-tabs-bar">
+                <div class="code-tab-list" role="tablist">
+                  <button class="code-tab is-active" data-code-lang="cfn" type="button">cloudformation.yaml</button>
+                  <button class="code-tab" data-code-lang="airflow" type="button">airflow_dag.py</button>
+                  <button class="code-tab" data-code-lang="mcp" type="button">mcp_prompt.json</button>
+                </div>
+                <button class="copy-code-btn" id="copy-pipeline-code" type="button">Copy</button>
+              </div>
+              <pre class="code-pre"><code id="pipeline-code-output"></code></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Multi-Agent Annotation & LLM Judge Simulator -->
+        <div class="lab-panel" id="panel-eval" role="tabpanel" aria-labelledby="tab-eval" hidden>
+          <div class="lab-toolbar">
+            <div class="lab-toolbar-group">
+              <span class="sys-k">sample pair:</span>
+              <button class="pill-btn is-active" data-pair="0" type="button">Pair #1 · Exact Substitute</button>
+              <button class="pill-btn" data-pair="1" type="button">Pair #2 · Spec Mismatch</button>
+              <button class="pill-btn" data-pair="2" type="button">Pair #3 · Cross-Brand Upgrade</button>
+            </div>
+            <div class="lab-toolbar-group">
+              <button class="btn btn-primary" id="run-eval-btn" type="button" style="padding: 6px 14px; font-size: 0.8rem;">
+                Run Multi-Agent Trace
+              </button>
+            </div>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-left">
+              <div class="pair-card" id="eval-pair-card"></div>
+              <div>
+                <div class="sys-k" style="margin-bottom: 8px;">Annotator Agents → Claude on Bedrock Batch Judge</div>
+                <div class="trace-log" id="eval-trace-log"></div>
+              </div>
+            </div>
+
+            <div class="sim-right">
+              <div>
+                <div class="sys-k" style="margin-bottom: 10px;">Human Alignment Benchmark (9 Open-Source vs LLM Judge)</div>
+                <div class="bar-chart" id="eval-benchmark-chart"></div>
+              </div>
+
+              <div>
+                <div class="sys-k" style="margin-bottom: 10px;">Annotation Scale &amp; Cost Comparison</div>
+                <div class="impact-callout" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+                  <div>
+                    <div class="impact-item-label">Manual (4-person team)</div>
+                    <div class="impact-item-val">12 wks · $200,000/yr</div>
+                  </div>
+                  <div>
+                    <div class="impact-item-label">Multi-Agent Framework</div>
+                    <div class="impact-item-val" style="color: var(--accent);">2 days · $900/yr (~99% cut)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work History -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 · Work History</div>
+            <h2 class="section-title">Production ownership &amp; measurable impact</h2>
+            <p class="section-subtitle">
+              Select a skill in the matrix below to cross-highlight where it was applied in production.
+            </p>
+          </div>
+          <button class="pill-btn" id="clear-skill-filter" type="button" hidden>Clear skill highlight</button>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">04 · Technical Stack</div>
+            <h2 class="section-title">Interactive skill map</h2>
+            <p class="section-subtitle">
+              Click any technology pill to highlight matching experience streams and repositories.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-layout" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- GitHub Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">05 · Public Repositories</div>
+            <h2 class="section-title">Selected GitHub builds</h2>
+            <p class="section-subtitle">
+              Public projects from <a class="project-link" href="https://github.com/aayushinamdeo31" target="_blank" rel="noopener">@aayushinamdeo31</a>—spanning cozy zero-dependency Canvas games, security tooling, and ML/CV systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements -->
+    <section class="section" id="credentials" style="border-bottom: none;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">06 · Credentials</div>
+            <h2 class="section-title">Education &amp; achievements</h2>
+          </div>
+        </div>
+
+        <div class="creds-grid" id="credentials-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Aayushi Namdeo</strong> · Software Development Engineer II · Built with vanilla ES modules, zero build steps &amp; Markdown-first publishing.
+      </div>
+      <div class="footer-links">
+        <a href="mailto:aayushi.namdeo.3112@gmail.com">aayushi.namdeo.3112@gmail.com</a>
+        <a href="https://github.com/aayushinamdeo31" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/aayushi-namdeo-b17a74149/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Article Reader Drawer -->
+  <div class="reader-backdrop" id="reader-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="reader-doc-title">
+    <div class="reader-drawer">
+      <div class="reader-topbar">
+        <div class="sys-k" id="reader-breadcrumb">content/writing/</div>
+        <button class="icon-btn" id="close-reader-btn" type="button">Close (Esc)</button>
+      </div>
+      <div class="reader-scroll">
+        <article class="prose" id="reader-content"></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette & Developer Console -->
+  <div class="cmd-backdrop" id="cmd-backdrop" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <span class="cmd-prompt">&gt;</span>
+        <input
+          class="cmd-input"
+          id="cmd-input"
+          type="text"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Search sections, articles, or run CLI (whoami, help, theme dark)..."
+        />
+      </div>
+      <div class="cmd-list" id="cmd-list"></div>
+      <div class="cmd-terminal-out" id="cmd-terminal-out" hidden></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+</html>

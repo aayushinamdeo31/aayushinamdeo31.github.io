@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "ml-pipeline-builder-and-mcp",
+    "title": "From 16 Weeks to 1 Day: Visual ML Pipeline Builders & MCP Servers",
+    "category": "Architecture · AI Infra",
+    "date": "Amazon · ML Pipeline Builder Platform",
+    "readTime": "4 min read",
+    "tags": ["ai-infra", "aws"],
+    "excerpt": "How turning a drag-and-drop pipeline topology into deterministic CloudFormation stacks, Airflow DAGs, and an MCP server delivered a 7x replication speedup.",
+    "file": "./content/writing/ml-pipeline-builder-and-mcp.md"
+  },
+  {
+    "slug": "multi-agent-llm-judge-annotation",
+    "title": "Cutting Annotation Cost by ~99% with Multi-Agent LLM Judges",
+    "category": "AI Evaluation · Bedrock",
+    "date": "Amazon · Substitution Model Aggregation",
+    "readTime": "5 min read",
+    "tags": ["ai-infra", "aws", "distributed-systems"],
+    "excerpt": "Benchmarking 9 open-source rerankers against 10 upstream models, validating an 81.2%-aligned Claude Bedrock judge, and labeling 15,000 pairs in 2 days.",
+    "file": "./content/writing/multi-agent-llm-judge-annotation.md"
+  },
+  {
+    "slug": "detail-page-personalization-prime-day",
+    "title": "Tailoring Amazon Detail Pages Across 24+ Marketplaces at Prime Day Scale",
+    "category": "Distributed Systems · Retail",
+    "date": "Amazon · Customer-Facing Retail Systems",
+    "readTime": "4 min read",
+    "tags": ["distributed-systems"],
+    "excerpt": "Designing a signal-driven page-rendering layer that lifted CTR and conversion by 25%+ annually while surviving 3+ years of Prime Day traffic.",
+    "file": "./content/writing/detail-page-personalization-prime-day.md"
+  },
+  {
+    "slug": "security-automation-python-tooling",
+    "title": "Engineering Network Security & Scraping Tooling in Python",
+    "category": "Security Automation",
+    "date": "Security Brigade · 2020–2021",
+    "readTime": "3 min read",
+    "tags": ["security"],
+    "excerpt": "Building reusable Python libraries around Requests, BeautifulSoup, Scrapy, and Scapy to automate vulnerability monitoring and data collection.",
+    "file": "./content/writing/security-automation-python-tooling.md"
+  }
+]
