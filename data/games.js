@@ -5,8 +5,7 @@
 //   emoji     small glyph shown on the card
 //   tagline   one-line description
 //   tags      short labels
-//   url       where the game is hosted (must allow being embedded in an iframe)
-//   embed     false to always open in a new tab instead of the in-page player
+//   url       where the game is hosted (opens in a new tab)
 export const GAMES = [
   {
     id: "kitty-come-home",
@@ -15,7 +14,6 @@ export const GAMES = [
     tagline: "Toss hearts to coax Mochi the cat back into her arms.",
     tags: ["Canvas", "Mobile-friendly", "No libraries"],
     url: "https://aayushinamdeo31.github.io/kitty-come-home/",
-    repoUrl: "https://github.com/aayushinamdeo31/kitty-come-home",
-    embed: true
+    repoUrl: "https://github.com/aayushinamdeo31/kitty-come-home"
   }
 ];

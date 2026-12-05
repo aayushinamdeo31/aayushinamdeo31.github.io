@@ -6,12 +6,8 @@ const esc = (s) =>
 export function initGames() {
   const backdrop = document.getElementById("games-backdrop");
   const grid = document.getElementById("games-grid");
-  const player = document.getElementById("game-player");
-  const frame = document.getElementById("game-frame");
-  const playerTitle = document.getElementById("game-player-title");
-  const playerNewTab = document.getElementById("game-player-newtab");
   const openBtn = document.getElementById("open-games-btn");
-  if (!backdrop || !grid || !player || !frame) return { open() {}, play() {} };
+  if (!backdrop || !grid) return { open() {}, play() {} };
 
   const countEl = document.getElementById("games-count");
   if (countEl) countEl.textContent = String(GAMES.length);
@@ -26,8 +22,7 @@ export function initGames() {
         <div class="tag-row">${(g.tags || []).map((t) => `<span class="tech-tag">${esc(t)}</span>`).join("")}</div>
       </div>
       <div class="game-actions">
-        <button class="btn btn-primary" type="button" data-play="${esc(g.id)}">▶ Play</button>
-        <a class="btn btn-secondary" href="${esc(g.url)}" target="_blank" rel="noopener">New tab</a>
+        <a class="btn btn-primary" href="${esc(g.url)}" target="_blank" rel="noopener">Play in new tab ↗</a>
       </div>
     </article>`
   ).join("");
@@ -37,45 +32,23 @@ export function initGames() {
     document.body.style.overflow = "hidden";
   }
 
-  function closeAll() {
-    stop();
+  function close() {
     backdrop.hidden = true;
     document.body.style.overflow = "";
   }
 
-  function stop() {
-    player.hidden = true;
-    frame.src = "about:blank";
-  }
-
   function play(id) {
     const g = GAMES.find((x) => x.id === id);
-    if (!g) return;
-    if (g.embed === false) {
-      window.open(g.url, "_blank", "noopener");
-      return;
-    }
-    open();
-    playerTitle.textContent = g.title;
-    playerNewTab.href = g.url;
-    frame.src = g.url;
-    player.hidden = false;
+    if (g) window.open(g.url, "_blank", "noopener");
   }
 
-  grid.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-play]");
-    if (btn) play(btn.dataset.play);
-  });
   openBtn?.addEventListener("click", open);
-  document.getElementById("games-close")?.addEventListener("click", closeAll);
-  document.getElementById("game-player-back")?.addEventListener("click", stop);
+  document.getElementById("games-close")?.addEventListener("click", close);
   backdrop.addEventListener("click", (e) => {
-    if (e.target === backdrop) closeAll();
+    if (e.target === backdrop) close();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key !== "Escape" || backdrop.hidden) return;
-    if (!player.hidden) stop();
-    else closeAll();
+    if (e.key === "Escape" && !backdrop.hidden) close();
   });
 
   return { open, play };
