@@ -1791,3 +1791,6 @@ kbd {
     display: none !important;
   }
 }
+
+.game-player-bar .icon-btn { white-space: nowrap; flex-shrink: 0; }
+.game-player-bar strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
