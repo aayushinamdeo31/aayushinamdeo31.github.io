@@ -10,6 +10,7 @@ import { renderMarkdown } from "./markdown.js";
 import { initPipelineStudio } from "./pipeline-studio.js";
 import { initAgentEvalSim } from "./agent-eval-sim.js";
 import { initCommandPalette } from "./command-palette.js";
+import { initGames } from "./games.js";
 
 const WRITING_INDEX_FALLBACK = [
   {
@@ -480,8 +481,11 @@ async function main() {
   document.getElementById("copy-email-btn")?.addEventListener("click", copyEmail);
   document.getElementById("print-resume-btn")?.addEventListener("click", () => window.print());
 
+  const games = initGames();
+
   // Command palette
   initCommandPalette({
+    games,
     articles,
     onOpenArticle: openArticle,
     onToggleTheme: toggleTheme,

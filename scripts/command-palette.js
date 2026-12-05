@@ -1,4 +1,7 @@
+import { GAMES } from "./games.js";
+
 export function initCommandPalette({
+  games,
   articles,
   onOpenArticle,
   onToggleTheme,
@@ -27,6 +30,11 @@ export function initCommandPalette({
     { id: "act-print", title: "Print / Save Resume as PDF", sub: "window.print()", run: () => window.print() }
   ];
 
+  const gameCommands = [
+    { id: "games-open", title: "Open Games library", sub: "games", run: () => games.open() },
+    ...GAMES.map((g) => ({ id: `game-${g.id}`, title: `Play: ${g.title}`, sub: "game", run: () => games.play(g.id) }))
+  ];
+
   const articleCommands = articles.map((a) => ({
     id: `article-${a.slug}`,
     title: `Read: ${a.title}`,
@@ -42,7 +50,7 @@ export function initCommandPalette({
     { id: "cli-help", title: "cli: help", sub: "CLI", cli: "help" }
   ];
 
-  const allCommands = [...baseCommands, ...articleCommands, ...cliCommands];
+  const allCommands = [...baseCommands, ...gameCommands, ...articleCommands, ...cliCommands];
   let selectedIdx = 0;
 
   function jump(hash) {
