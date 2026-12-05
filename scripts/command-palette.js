@@ -21,6 +21,7 @@ export function initCommandPalette({
     { id: "nav-exp", title: "Go to Work History", sub: "#experience", run: () => jump("#experience") },
     { id: "nav-skills", title: "Go to Interactive Skill Matrix", sub: "#skills", run: () => jump("#skills") },
     { id: "nav-projects", title: "Go to GitHub Projects (Kitty Come Home, Security, ML)", sub: "#projects", run: () => jump("#projects") },
+    { id: "nav-achievements", title: "Go to Hackathon Achievements", sub: "#achievements", run: () => jump("#achievements") },
     { id: "act-theme", title: "Toggle Light / Dark Theme", sub: "theme", run: () => onToggleTheme() },
     { id: "act-email", title: "Copy Email (aayushi.namdeo.3112@gmail.com)", sub: "clipboard", run: () => onCopyEmail() },
     { id: "act-print", title: "Print / Save Resume as PDF", sub: "window.print()", run: () => window.print() }

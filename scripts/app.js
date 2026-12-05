@@ -216,39 +216,51 @@ function renderProjects(repoStatsMap = {}) {
   }).join("");
 }
 
-function renderCredentials() {
-  const grid = document.getElementById("credentials-grid");
-  if (!grid) return;
+function renderAchievementsAndEducation() {
+  const achGrid = document.getElementById("achievements-grid");
+  if (achGrid) {
+    achGrid.innerHTML = ACHIEVEMENTS.map(
+      (a) => `
+      <article class="achievement-card">
+        <div class="achievement-media">
+          <img
+            src="${a.image}"
+            alt="${a.imageAlt}"
+            class="achievement-img"
+            loading="lazy"
+          />
+        </div>
+        <div class="achievement-body">
+          <div class="achievement-top">
+            <span class="article-badge">${a.badge}</span>
+            <span class="achievement-year">${a.year}</span>
+          </div>
+          <h3 class="achievement-title">${a.title}</h3>
+          <p class="achievement-desc">${a.detail}</p>
+        </div>
+      </article>`
+    ).join("");
+  }
 
-  grid.innerHTML = `
-    <div class="cred-card">
-      <div class="section-kicker">Education</div>
-      <ul class="cred-list">
-        ${EDUCATION.map(
-          (e) => `
-          <li class="cred-item">
-            <div class="cred-title">${e.degree}</div>
-            <div class="cred-sub">${e.institution}</div>
-            <div class="cred-sub" style="font-family: var(--font-mono); font-size: 0.78rem; margin-top: 6px;">
-              ${e.detail} · ${e.period} · ${e.location}
-            </div>
-          </li>`
-        ).join("")}
-      </ul>
-    </div>
-    <div class="cred-card">
-      <div class="section-kicker">Achievements</div>
-      <ul class="cred-list">
-        ${ACHIEVEMENTS.map(
-          (a) => `
-          <li class="cred-item">
-            <div class="cred-title">${a.title}</div>
-            <div class="cred-sub">${a.detail}</div>
-          </li>`
-        ).join("")}
-      </ul>
-    </div>
-  `;
+  const eduGrid = document.getElementById("education-grid");
+  if (eduGrid) {
+    eduGrid.innerHTML = `
+      <div class="cred-card">
+        <ul class="cred-list" style="margin-top: 0;">
+          ${EDUCATION.map(
+            (e) => `
+            <li class="cred-item">
+              <div class="cred-title">${e.degree}</div>
+              <div class="cred-sub">${e.institution}</div>
+              <div class="cred-sub" style="font-family: var(--font-mono); font-size: 0.78rem; margin-top: 6px;">
+                ${e.detail} · ${e.period} · ${e.location}
+              </div>
+            </li>`
+          ).join("")}
+        </ul>
+      </div>
+    `;
+  }
 }
 
 function initLabTabs() {
@@ -322,7 +334,7 @@ async function main() {
   initPipelineStudio(showToast);
   initAgentEvalSim();
   renderProjects();
-  renderCredentials();
+  renderAchievementsAndEducation();
   initScrollSpy();
   hydrateGitHubStats();
 

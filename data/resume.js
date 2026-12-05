@@ -212,13 +212,21 @@ export const EDUCATION = [
 
 export const ACHIEVEMENTS = [
   {
-    title: "1st Runner-Up — Hackfest, Jabalpur SmartCity Hackathon",
+    title: "1st Runner-Up in Hackfest, Jabalpur SmartCity Hackathon",
     year: "2021",
-    detail: "Recognized for building and pitching a SmartCity engineering solution at Hackfest."
+    badge: "1st Runner-Up · ₹21,000 Prize",
+    image: "./assets/images/smartcity-hackfest-2021.jpeg",
+    imageAlt: "Aayushi Namdeo receiving the Hackfest Jabalpur SmartCity Hackathon 2021 award on stage",
+    detail:
+      "Awarded 1st Runner-Up (Team Virtual Vibes) at Hackfest, Jabalpur SmartCity Hackathon 2021."
   },
   {
-    title: "3rd Rank (Team Leader) — EMPI Hackathon, Delhi",
+    title: "3rd Rank (Team Leader), EMPI Hackathon, Delhi",
     year: "2019",
-    detail: "Led the team to a top-three national podium finish."
+    badge: "3rd Rank · Team Leader · ₹20,000 Prize",
+    image: "./assets/images/empi-hackathon-2019.jpeg",
+    imageAlt: "Aayushi Namdeo holding the EMPI Mobility Mission Festival 2019 Hackathon Third Prize certificate and check",
+    detail:
+      "Led the team to 3rd Rank at the EMPI Mobility Mission Festival Hackathon in New Delhi (2019)."
   }
 ];

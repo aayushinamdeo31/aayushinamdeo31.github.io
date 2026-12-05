@@ -50,6 +50,7 @@
         <a class="nav-link" href="#experience">Experience</a>
         <a class="nav-link" href="#skills">Skills</a>
         <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#achievements">Achievements</a>
       </nav>
 
       <div class="nav-actions">
@@ -90,47 +91,57 @@
             </div>
           </div>
 
-          <aside class="sys-card" aria-label="Engineer profile summary">
+          <aside class="sys-card hero-profile-card" aria-label="Engineer profile summary">
             <div class="sys-card-header">
               <span class="sys-card-dots" aria-hidden="true"><span></span><span></span><span></span></span>
               <span>system.profile.json</span>
             </div>
-            <div class="sys-card-body">
-              <div class="sys-kv-list">
-                <div class="sys-kv">
-                  <span class="sys-k">role</span>
-                  <span class="sys-v">SDE II · Amazon</span>
+            <div class="hero-card-split">
+              <figure class="hero-avatar-frame">
+                <img
+                  src="./assets/images/hero-avatar.jpeg"
+                  alt="Aayushi Namdeo custom 3D football figurine avatar in stadium lights"
+                  class="hero-avatar-img"
+                />
+                <figcaption class="hero-avatar-caption">off-clock · football</figcaption>
+              </figure>
+              <div class="sys-card-body">
+                <div class="sys-kv-list">
+                  <div class="sys-kv">
+                    <span class="sys-k">role</span>
+                    <span class="sys-v">SDE II · Amazon</span>
+                  </div>
+                  <div class="sys-kv">
+                    <span class="sys-k">tenure</span>
+                    <span class="sys-v">6+ yrs (2021–Present)</span>
+                  </div>
+                  <div class="sys-kv">
+                    <span class="sys-k">domains</span>
+                    <span class="sys-v">Distributed · AI/ML</span>
+                  </div>
+                  <div class="sys-kv">
+                    <span class="sys-k">stack</span>
+                    <span class="sys-v">Java · Python · TS · AWS</span>
+                  </div>
+                  <div class="sys-kv">
+                    <span class="sys-k">education</span>
+                    <span class="sys-v">B.Tech CSE · 8.6 CGPA</span>
+                  </div>
+                  <div class="sys-kv">
+                    <span class="sys-k">links</span>
+                    <span class="sys-v">
+                      <a class="project-link" href="https://github.com/aayushinamdeo31" target="_blank" rel="noopener">GitHub</a>
+                      ·
+                      <a class="project-link" href="https://www.linkedin.com/in/aayushi-namdeo-b17a74149/" target="_blank" rel="noopener">LinkedIn</a>
+                    </span>
+                  </div>
                 </div>
-                <div class="sys-kv">
-                  <span class="sys-k">tenure</span>
-                  <span class="sys-v">6+ yrs (Amazon: 2021–Present)</span>
+                <div class="tag-row" style="margin-top: 10px;">
+                  <span class="tech-tag">Bedrock · Claude</span>
+                  <span class="tech-tag">Airflow</span>
+                  <span class="tech-tag">CDK / CFN</span>
+                  <span class="tech-tag">MCP</span>
                 </div>
-                <div class="sys-kv">
-                  <span class="sys-k">domains</span>
-                  <span class="sys-v">Distributed Systems · AI/ML Infra</span>
-                </div>
-                <div class="sys-kv">
-                  <span class="sys-k">stack</span>
-                  <span class="sys-v">Java · Python · TypeScript · AWS</span>
-                </div>
-                <div class="sys-kv">
-                  <span class="sys-k">education</span>
-                  <span class="sys-v">B.Tech CSE · 8.6 CGPA</span>
-                </div>
-                <div class="sys-kv">
-                  <span class="sys-k">links</span>
-                  <span class="sys-v">
-                    <a class="project-link" href="https://github.com/aayushinamdeo31" target="_blank" rel="noopener">GitHub</a>
-                    ·
-                    <a class="project-link" href="https://www.linkedin.com/in/aayushi-namdeo-b17a74149/" target="_blank" rel="noopener">LinkedIn</a>
-                  </span>
-                </div>
-              </div>
-              <div class="tag-row" style="margin-top: 8px;">
-                <span class="tech-tag">Bedrock · Claude</span>
-                <span class="tech-tag">Airflow</span>
-                <span class="tech-tag">CloudFormation / CDK</span>
-                <span class="tech-tag">MCP</span>
               </div>
             </div>
           </aside>
@@ -362,17 +373,34 @@
       </div>
     </section>
 
-    <!-- Education & Achievements -->
-    <section class="section" id="credentials" style="border-bottom: none;">
+    <!-- Achievements -->
+    <section class="section" id="achievements">
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">06 · Credentials</div>
-            <h2 class="section-title">Education &amp; achievements</h2>
+            <div class="section-kicker">06 · Achievements</div>
+            <h2 class="section-title">Hackathon podium finishes</h2>
+            <p class="section-subtitle">
+              National and smart-city hackathon awards from building and pitching under pressure.
+            </p>
           </div>
         </div>
 
-        <div class="creds-grid" id="credentials-grid"></div>
+        <div class="achievements-grid" id="achievements-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education" style="border-bottom: none;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">07 · Education</div>
+            <h2 class="section-title">Academic foundation</h2>
+          </div>
+        </div>
+
+        <div class="education-grid" id="education-grid"></div>
       </div>
     </section>
   </main>

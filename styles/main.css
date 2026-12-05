@@ -178,8 +178,8 @@ kbd {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
-  gap: 40px;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  gap: 32px;
   align-items: start;
 }
 
@@ -236,9 +236,9 @@ kbd {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 16px;
+  padding: 9px 14px;
   border-radius: var(--radius-sm);
-  font-size: 0.875rem;
+  font-size: 0.84rem;
   font-weight: 600;
   transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
@@ -302,6 +302,38 @@ kbd {
 
 .sys-card-body {
   padding: 18px 18px 16px;
+}
+
+.hero-card-split {
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.hero-avatar-frame {
+  margin: 0;
+  padding: 14px 0 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-avatar-img {
+  width: 100%;
+  aspect-ratio: 5 / 6;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  display: block;
+}
+
+.hero-avatar-caption {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  text-align: center;
 }
 
 .sys-kv-list {
@@ -1089,6 +1121,88 @@ kbd {
   text-decoration: underline;
 }
 
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.achievement-media {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  padding: 14px;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievement-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.achievement-body {
+  padding: 20px 22px 22px;
+  display: grid;
+  gap: 8px;
+}
+
+.achievement-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.achievement-year {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.achievement-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  line-height: 1.25;
+  font-weight: 500;
+}
+
+.achievement-desc {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .creds-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1416,6 +1530,7 @@ kbd {
   .writing-grid,
   .skills-layout,
   .projects-grid,
+  .achievements-grid,
   .creds-grid {
     grid-template-columns: 1fr;
   }
@@ -1438,6 +1553,20 @@ kbd {
 @media (max-width: 720px) {
   .nav-links {
     display: none;
+  }
+
+  .hero-card-split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-avatar-frame {
+    padding: 16px 16px 0;
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .achievement-media {
+    height: 260px;
   }
 
   .hero {
