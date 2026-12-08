@@ -15,5 +15,14 @@ export const GAMES = [
     tags: ["Canvas", "Mobile-friendly", "No libraries"],
     url: "https://aayushinamdeo31.github.io/kitty-come-home/",
     repoUrl: "https://github.com/aayushinamdeo31/kitty-come-home"
+    },
+  {
+    id: "whisker-city",
+    title: "Whisker City",
+    emoji: "🐈",
+    tagline: "Open-world 3D cat adventure: roam five districts as Tim Tim, take missions, drive and dodge the bulldog cops.",
+    tags: ["3D", "Babylon.js", "Open world", "Mobile-friendly"],
+    url: "https://aayushinamdeo31.github.io/whisker-city/",
+    repoUrl: "https://github.com/aayushinamdeo31/whisker-city"
   }
 ];
